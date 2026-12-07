@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="description" content="Les jeux de société de la Chantecler board game night, avec leurs règles en vidéo." />
+    <meta name="theme-color" content="#fafaf9" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0c0a09" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Chantecler board game night</title>
+  </head>
+  <body class="min-h-dvh bg-stone-50 text-stone-900 antialiased dark:bg-stone-950 dark:text-stone-100">
+    <header class="mx-auto max-w-5xl px-4 pt-8 pb-4">
+      <h1 class="text-2xl font-bold tracking-tight sm:text-3xl">Chantecler board game night</h1>
+      <p class="mt-1 text-sm text-stone-500 dark:text-stone-400">Touchez un jeu pour voir ses règles en vidéo.</p>
+    </header>
+
+    <div class="sticky top-0 z-10 border-b border-stone-200 bg-stone-50/90 backdrop-blur dark:border-stone-800 dark:bg-stone-950/90">
+      <div class="mx-auto max-w-5xl px-4 py-3">
+        <label class="relative block">
+          <span class="sr-only">Rechercher un jeu</span>
+          <svg class="pointer-events-none absolute top-1/2 left-3.5 size-5 -translate-y-1/2 text-stone-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input
+            id="search"
+            type="search"
+            placeholder="Rechercher un jeu…"
+            autocomplete="off"
+            class="w-full rounded-full border border-stone-300 bg-white py-2.5 pr-4 pl-11 text-base outline-none placeholder:text-stone-400 focus:border-stone-500 focus:ring-2 focus:ring-stone-200 dark:border-stone-700 dark:bg-stone-900 dark:focus:border-stone-500 dark:focus:ring-stone-800"
+          />
+        </label>
+        <div id="tags" class="-mx-4 mt-3 flex gap-2 overflow-x-auto px-4 pb-1 [scrollbar-width:none] sm:flex-wrap sm:overflow-visible" role="group" aria-label="Filtrer par catégorie"></div>
+      </div>
+    </div>
+
+    <main class="mx-auto max-w-5xl px-4 pt-4 pb-12">
+      <div class="mb-3 flex items-center justify-between text-sm text-stone-500 dark:text-stone-400">
+        <p id="count" aria-live="polite"></p>
+        <button id="reset" type="button" class="hidden font-medium text-stone-700 underline underline-offset-2 dark:text-stone-300">Tout effacer</button>
+      </div>
+      <ul id="grid" class="grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 md:grid-cols-4 lg:grid-cols-5"></ul>
+      <div id="empty" class="hidden py-16 text-center text-stone-500 dark:text-stone-400">
+        <p>Aucun jeu ne correspond à votre recherche.</p>
+      </div>
+    </main>
+
+    <footer class="mx-auto max-w-5xl px-4 pb-10 text-xs text-stone-400 dark:text-stone-500">
+      Vidéos : Ludochrono (Ludovox) et éditeurs · Images : Ludum
+    </footer>
+
+    <dialog id="no-video" class="m-auto w-[min(22rem,calc(100%-2rem))] rounded-2xl bg-white p-0 text-stone-900 shadow-xl backdrop:bg-stone-950/50 dark:bg-stone-900 dark:text-stone-100">
+      <div class="p-6">
+      <p id="no-video-title" class="text-lg font-semibold"></p>
+      <p class="mt-1 text-sm text-stone-500 dark:text-stone-400">Pas de vidéo des règles pour ce jeu.</p>
+      <p id="no-video-text" class="mt-4"></p>
+      <form method="dialog" class="mt-6">
+        <button class="w-full rounded-full bg-stone-900 py-2.5 font-medium text-white dark:bg-stone-100 dark:text-stone-900">Compris</button>
+      </form>
+      </div>
+    </dialog>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

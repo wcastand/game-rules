@@ -1,0 +1,406 @@
+[
+  {
+    "name": "7 Wonders",
+    "image": "images/7-wonders.jpg",
+    "video_url": "https://www.youtube.com/watch?v=Gnl2iiu9PZ0",
+    "owner": "William",
+    "tags": [
+      "Stratégie",
+      "Cartes"
+    ],
+    "duration": "~30 min",
+    "players": "3 à 7",
+    "age": 10
+  },
+  {
+    "name": "7 Wonders Architects",
+    "image": "images/7-wonders-architects.jpg",
+    "video_url": "https://www.youtube.com/watch?v=mAarfGSFdNw",
+    "owner": "William",
+    "tags": [
+      "Stratégie",
+      "Cartes",
+      "Jouable à 2"
+    ],
+    "duration": "~25 min",
+    "players": "2 à 7",
+    "age": 8
+  },
+  {
+    "name": "Akropolis",
+    "image": "images/akropolis.jpg",
+    "video_url": "https://www.youtube.com/watch?v=PGryungP-Gs",
+    "owner": "William",
+    "tags": [
+      "Stratégie",
+      "Jouable à 2"
+    ],
+    "duration": "~25 min",
+    "players": "1 à 4",
+    "age": 8
+  },
+  {
+    "name": "Ancient Knowledge",
+    "image": "images/ancient-knowledge.jpg",
+    "video_url": "https://www.youtube.com/watch?v=8cQhmYQ9ZHQ",
+    "owner": "William",
+    "tags": [
+      "Stratégie",
+      "Cartes",
+      "Jouable à 2"
+    ],
+    "duration": "~75 min",
+    "players": "2 à 4",
+    "age": 12
+  },
+  {
+    "name": "Azul",
+    "image": "images/azul.jpg",
+    "video_url": "https://www.youtube.com/watch?v=C9zOpikMSzA",
+    "owner": "William",
+    "tags": [
+      "Stratégie",
+      "Jouable à 2"
+    ],
+    "duration": "~30-45 min",
+    "players": "2 à 4",
+    "age": 8
+  },
+  {
+    "name": "Cartes classiques",
+    "image": "images/cartes-classiques.svg",
+    "video_url": null,
+    "owner": "Diane",
+    "tags": [
+      "Cartes",
+      "Grand groupe",
+      "Jouable à 2"
+    ],
+    "duration": "Variable",
+    "players": "Variable",
+    "age": null
+  },
+  {
+    "name": "Codenames",
+    "image": "images/codenames.jpg",
+    "video_url": "https://www.youtube.com/watch?v=Bi5q9YuCEQw",
+    "owner": "William",
+    "tags": [
+      "Ambiance",
+      "En équipe",
+      "Mots & idées",
+      "Rapide",
+      "Grand groupe",
+      "Jouable à 2"
+    ],
+    "duration": "~15 min",
+    "players": "2 à 8+",
+    "age": 14
+  },
+  {
+    "name": "Codex Naturalis",
+    "image": "images/codex-naturalis.jpg",
+    "video_url": "https://www.youtube.com/watch?v=KFkdIg5eFm4",
+    "owner": "William",
+    "tags": [
+      "Stratégie",
+      "Cartes",
+      "Jouable à 2"
+    ],
+    "duration": "~25 min",
+    "players": "2 à 4",
+    "age": 7
+  },
+  {
+    "name": "Courtisans",
+    "image": "images/courtisans.jpg",
+    "video_url": "https://www.youtube.com/watch?v=7h5bvSxWR4U",
+    "owner": "William",
+    "tags": [
+      "Cartes",
+      "Jouable à 2"
+    ],
+    "duration": "~30 min",
+    "players": "2 à 5",
+    "age": 8
+  },
+  {
+    "name": "Dany",
+    "image": "images/dany.jpg",
+    "video_url": "https://www.youtube.com/watch?v=2CG8yjaSAJg",
+    "owner": "William",
+    "tags": [
+      "Ambiance",
+      "Bluff",
+      "Mots & idées",
+      "Grand groupe"
+    ],
+    "duration": "~30 min",
+    "players": "3 à 8",
+    "age": 14
+  },
+  {
+    "name": "Dnup",
+    "image": "images/dnup.jpg",
+    "video_url": "https://www.youtube.com/watch?v=b6U_VOJy8Lw",
+    "owner": "William",
+    "tags": [
+      "Cartes",
+      "Rapide",
+      "Jouable à 2"
+    ],
+    "duration": "~20 min",
+    "players": "2 à 5",
+    "age": 8
+  },
+  {
+    "name": "Fiesta de los Muertos",
+    "image": "images/fiesta-de-los-muertos.jpg",
+    "video_url": "https://www.youtube.com/watch?v=4KAMJ6bDV6A",
+    "owner": "William",
+    "tags": [
+      "Ambiance",
+      "Coopératif",
+      "Mots & idées",
+      "Rapide",
+      "Grand groupe"
+    ],
+    "duration": "~15-20 min",
+    "players": "3 à 8",
+    "age": 12
+  },
+  {
+    "name": "Flip 7",
+    "image": "images/flip-7.jpg",
+    "video_url": "https://www.youtube.com/watch?v=JGZEygtjen4",
+    "owner": "William",
+    "tags": [
+      "Ambiance",
+      "Cartes",
+      "Rapide",
+      "Grand groupe"
+    ],
+    "duration": "~20 min",
+    "players": "3 et +",
+    "age": 8
+  },
+  {
+    "name": "Flip 7 Vengeance",
+    "image": "images/flip-7-vengeance.jpg",
+    "video_url": "https://www.youtube.com/watch?v=VBvU0RorKWY",
+    "owner": "William",
+    "tags": [
+      "Ambiance",
+      "Cartes",
+      "Rapide",
+      "Grand groupe"
+    ],
+    "duration": "~20 min",
+    "players": "3 et +",
+    "age": 8
+  },
+  {
+    "name": "Longue vie au roi",
+    "image": "images/longue-vie-au-roi.jpg",
+    "video_url": "https://www.youtube.com/watch?v=qbbEQG_42hA",
+    "owner": "William",
+    "tags": [
+      "Bluff",
+      "Rapide"
+    ],
+    "duration": "~20 min",
+    "players": "3 à 6",
+    "age": 10
+  },
+  {
+    "name": "Love Letter",
+    "image": "images/love-letter.jpg",
+    "video_url": "https://www.youtube.com/watch?v=c8tWq0y83oU",
+    "owner": "William",
+    "tags": [
+      "Bluff",
+      "Cartes",
+      "Rapide",
+      "Jouable à 2"
+    ],
+    "duration": "~20 min",
+    "players": "2 à 6",
+    "age": 8
+  },
+  {
+    "name": "Moon Colony Bloodbath",
+    "image": "images/moon-colony-bloodbath.jpg",
+    "video_url": "https://www.youtube.com/watch?v=nCIW3aKd7Mk",
+    "owner": "William",
+    "tags": [
+      "Stratégie",
+      "Jouable à 2"
+    ],
+    "duration": "~45-90 min",
+    "players": "1 à 5",
+    "age": 14
+  },
+  {
+    "name": "Mouton Mouton",
+    "image": "images/mouton-mouton.jpg",
+    "video_url": "https://www.youtube.com/watch?v=73IP6AdbOqY",
+    "owner": "Sloane",
+    "tags": [
+      "Ambiance",
+      "En équipe",
+      "Mots & idées",
+      "Rapide",
+      "Grand groupe"
+    ],
+    "duration": "Variable (~20 min)",
+    "players": "3 à 8",
+    "age": 12
+  },
+  {
+    "name": "Pandemic",
+    "image": "images/pandemic.jpg",
+    "video_url": "https://www.youtube.com/watch?v=R0Qcma3g9JI",
+    "owner": "William",
+    "tags": [
+      "Coopératif",
+      "Stratégie",
+      "Jouable à 2"
+    ],
+    "duration": "~45 min",
+    "players": "2 à 4",
+    "age": 8
+  },
+  {
+    "name": "Perudo",
+    "image": "images/perudo.jpg",
+    "video_url": "https://www.youtube.com/watch?v=6p0pmvyqznQ",
+    "owner": "Sloane",
+    "tags": [
+      "Ambiance",
+      "Bluff",
+      "Rapide"
+    ],
+    "duration": "~20 min",
+    "players": "3 à 6",
+    "age": 8
+  },
+  {
+    "name": "Pifo France",
+    "image": "images/pifo-france.jpg",
+    "video_url": "https://www.youtube.com/watch?v=vqkUnCYPpH4",
+    "owner": "William",
+    "tags": [
+      "Ambiance",
+      "Quiz",
+      "Rapide",
+      "Grand groupe",
+      "Jouable à 2"
+    ],
+    "duration": "~15 min",
+    "players": "2 à 12",
+    "age": 10
+  },
+  {
+    "name": "Sides",
+    "image": "images/sides.jpg",
+    "video_url": "https://www.youtube.com/watch?v=HeqlCd55XxE",
+    "owner": "Matthieu & Marine",
+    "tags": [
+      "Ambiance",
+      "Coopératif",
+      "Mots & idées",
+      "Rapide",
+      "Grand groupe",
+      "Jouable à 2"
+    ],
+    "duration": "~20 min",
+    "players": "2 à 9",
+    "age": 10
+  },
+  {
+    "name": "Skull",
+    "image": "images/skull.jpg",
+    "video_url": "https://www.youtube.com/watch?v=D44M1lHDFYo",
+    "owner": "Matthieu & Marine",
+    "tags": [
+      "Ambiance",
+      "Bluff"
+    ],
+    "duration": "~30 min",
+    "players": "3 à 6",
+    "age": 10
+  },
+  {
+    "name": "Skyjo",
+    "image": "images/skyjo.jpg",
+    "video_url": "https://www.youtube.com/watch?v=4BJv_vDqou8",
+    "owner": "Diane",
+    "tags": [
+      "Ambiance",
+      "Cartes",
+      "Grand groupe",
+      "Jouable à 2"
+    ],
+    "duration": "~30 min",
+    "players": "2 à 8",
+    "age": 8
+  },
+  {
+    "name": "That's Not a Hat",
+    "image": "images/that-s-not-a-hat.jpg",
+    "video_url": "https://www.youtube.com/watch?v=VbDSZZ8zOSs",
+    "owner": "Sloane",
+    "tags": [
+      "Ambiance",
+      "Bluff",
+      "Cartes",
+      "Rapide",
+      "Grand groupe"
+    ],
+    "duration": "~15 min (parties courtes)",
+    "players": "3 à 8",
+    "age": 8
+  },
+  {
+    "name": "The Crew",
+    "image": "images/the-crew.jpg",
+    "video_url": "https://www.youtube.com/watch?v=_2azdwSTgTA",
+    "owner": "William",
+    "tags": [
+      "Coopératif",
+      "Cartes",
+      "Rapide",
+      "Jouable à 2"
+    ],
+    "duration": "~20 min",
+    "players": "2 à 5",
+    "age": 10
+  },
+  {
+    "name": "The Gang",
+    "image": "images/the-gang.jpg",
+    "video_url": "https://www.youtube.com/watch?v=XuFh95xch0U",
+    "owner": "William",
+    "tags": [
+      "Coopératif",
+      "Cartes",
+      "Rapide"
+    ],
+    "duration": "~20 min",
+    "players": "3 à 6",
+    "age": 10
+  },
+  {
+    "name": "Trio",
+    "image": "images/trio.jpg",
+    "video_url": "https://www.youtube.com/watch?v=v3vuiefHd30",
+    "owner": "William",
+    "tags": [
+      "Cartes",
+      "Rapide"
+    ],
+    "duration": "~15 min",
+    "players": "3 à 6",
+    "age": 7
+  }
+]

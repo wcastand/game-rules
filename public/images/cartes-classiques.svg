@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480">
+  <rect width="480" height="480" fill="#f4f1ea"/>
+  <g font-family="Georgia, serif" font-weight="700">
+    <g transform="rotate(-18 240 330)">
+      <rect x="150" y="110" width="170" height="240" rx="16" fill="#fff" stroke="#d6d0c4" stroke-width="3"/>
+      <text x="170" y="155" font-size="34" fill="#1f2937">A</text>
+      <text x="235" y="265" font-size="90" fill="#1f2937" text-anchor="middle">♠</text>
+    </g>
+    <g transform="rotate(0 240 330)">
+      <rect x="155" y="110" width="170" height="240" rx="16" fill="#fff" stroke="#d6d0c4" stroke-width="3"/>
+      <text x="175" y="155" font-size="34" fill="#dc2626">K</text>
+      <text x="240" y="265" font-size="90" fill="#dc2626" text-anchor="middle">♥</text>
+    </g>
+    <g transform="rotate(18 240 330)">
+      <rect x="160" y="110" width="170" height="240" rx="16" fill="#fff" stroke="#d6d0c4" stroke-width="3"/>
+      <text x="180" y="155" font-size="34" fill="#1f2937">Q</text>
+      <text x="245" y="265" font-size="90" fill="#1f2937" text-anchor="middle">♣</text>
+    </g>
+  </g>
+</svg>
