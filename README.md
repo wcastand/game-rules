@@ -29,5 +29,6 @@ Ajouter une entrée dans `src/games.json` et son image dans `public/images/` :
 ```
 
 `video_url` peut être `null` : un clic affiche alors « Demandez à {owner} de vous expliquer les règles ! ».
+Ajouter `"no_rules": true` pour un jeu sans règles à expliquer (ex. cartes classiques) : la carte n'est alors pas cliquable.
 
 Chaque push sur `main` redéploie le site sur GitHub Pages.

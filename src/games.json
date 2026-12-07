@@ -64,7 +64,8 @@
     ],
     "duration": "Variable",
     "players": "Variable",
-    "age": null
+    "age": null,
+    "no_rules": true
   },
   {
     "name": "Codenames",

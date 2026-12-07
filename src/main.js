@@ -73,7 +73,9 @@ function card(game, index) {
     : ''
   const badge = game.video_url
     ? `<span class="absolute right-2 bottom-2 flex items-center gap-1 rounded-full bg-red-600 px-2 py-1 text-[11px] font-semibold text-white shadow">${icons.play}Règles</span>`
-    : `<span class="absolute right-2 bottom-2 rounded-full bg-stone-800 px-2 py-1 text-[11px] font-semibold text-white shadow">Pas de vidéo</span>`
+    : game.no_rules
+      ? ''
+      : `<span class="absolute right-2 bottom-2 rounded-full bg-stone-800 px-2 py-1 text-[11px] font-semibold text-white shadow">Pas de vidéo</span>`
   const meta = [
     `<span class="inline-flex items-center gap-1">${icons.clock}${escape(game.duration)}</span>`,
     `<span class="inline-flex items-center gap-1">${icons.users}${escape(game.players)}</span>`,
@@ -86,11 +88,17 @@ function card(game, index) {
       <p class="flex flex-wrap gap-x-2.5 gap-y-0.5 text-xs text-stone-500 dark:text-stone-400">${meta}</p>
       <p class="mt-auto pt-1 text-xs text-stone-500 dark:text-stone-400">Amené par <span class="font-medium text-stone-700 dark:text-stone-300">${escape(game.owner)}</span></p>
     </div>`
-  const cls =
-    'flex h-full w-full flex-col overflow-hidden rounded-2xl border border-stone-200 bg-white text-left transition hover:border-stone-400 hover:shadow-md focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-stone-900 active:scale-[0.98] dark:border-stone-800 dark:bg-stone-900 dark:hover:border-stone-600 dark:focus-visible:outline-stone-100'
-  const inner = game.video_url
-    ? `<a href="${escape(game.video_url)}" target="_blank" rel="noopener" class="${cls}" aria-label="${escape(game.name)} : voir la vidéo des règles">${body}</a>`
-    : `<button type="button" data-index="${index}" class="${cls}" aria-label="${escape(game.name)} : pas de vidéo">${body}</button>`
+  const base =
+    'flex h-full w-full flex-col overflow-hidden rounded-2xl border border-stone-200 bg-white text-left dark:border-stone-800 dark:bg-stone-900'
+  const cls = `${base} transition hover:border-stone-400 hover:shadow-md focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-stone-900 active:scale-[0.98] dark:hover:border-stone-600 dark:focus-visible:outline-stone-100`
+  let inner
+  if (game.video_url) {
+    inner = `<a href="${escape(game.video_url)}" target="_blank" rel="noopener" class="${cls}" aria-label="${escape(game.name)} : voir la vidéo des règles">${body}</a>`
+  } else if (game.no_rules) {
+    inner = `<div class="${base}">${body}</div>`
+  } else {
+    inner = `<button type="button" data-index="${index}" class="${cls}" aria-label="${escape(game.name)} : pas de vidéo">${body}</button>`
+  }
   return `<li>${inner}</li>`
 }
 
