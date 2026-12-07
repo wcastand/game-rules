@@ -40,6 +40,19 @@
     "age": 8
   },
   {
+    "name": "Azul",
+    "image": "images/azul.jpg",
+    "video_url": "https://www.youtube.com/watch?v=C9zOpikMSzA",
+    "owner": "William",
+    "tags": [
+      "Stratégie",
+      "Jouable à 2"
+    ],
+    "duration": "~30-45 min",
+    "players": "2 à 4",
+    "age": 8
+  },
+  {
     "name": "Cartes classiques",
     "image": "images/cartes-classiques.svg",
     "video_url": null,
