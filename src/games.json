@@ -40,33 +40,6 @@
     "age": 8
   },
   {
-    "name": "Ancient Knowledge",
-    "image": "images/ancient-knowledge.jpg",
-    "video_url": "https://www.youtube.com/watch?v=8cQhmYQ9ZHQ",
-    "owner": "William",
-    "tags": [
-      "Stratégie",
-      "Cartes",
-      "Jouable à 2"
-    ],
-    "duration": "~75 min",
-    "players": "2 à 4",
-    "age": 12
-  },
-  {
-    "name": "Azul",
-    "image": "images/azul.jpg",
-    "video_url": "https://www.youtube.com/watch?v=C9zOpikMSzA",
-    "owner": "William",
-    "tags": [
-      "Stratégie",
-      "Jouable à 2"
-    ],
-    "duration": "~30-45 min",
-    "players": "2 à 4",
-    "age": 8
-  },
-  {
     "name": "Cartes classiques",
     "image": "images/cartes-classiques.svg",
     "video_url": null,
@@ -228,19 +201,6 @@
     "age": 8
   },
   {
-    "name": "Moon Colony Bloodbath",
-    "image": "images/moon-colony-bloodbath.jpg",
-    "video_url": "https://www.youtube.com/watch?v=nCIW3aKd7Mk",
-    "owner": "William",
-    "tags": [
-      "Stratégie",
-      "Jouable à 2"
-    ],
-    "duration": "~45-90 min",
-    "players": "1 à 5",
-    "age": 14
-  },
-  {
     "name": "Mouton Mouton",
     "image": "images/mouton-mouton.jpg",
     "video_url": "https://www.youtube.com/watch?v=73IP6AdbOqY",
@@ -255,20 +215,6 @@
     "duration": "Variable (~20 min)",
     "players": "3 à 8",
     "age": 12
-  },
-  {
-    "name": "Pandemic",
-    "image": "images/pandemic.jpg",
-    "video_url": "https://www.youtube.com/watch?v=R0Qcma3g9JI",
-    "owner": "William",
-    "tags": [
-      "Coopératif",
-      "Stratégie",
-      "Jouable à 2"
-    ],
-    "duration": "~45 min",
-    "players": "2 à 4",
-    "age": 8
   },
   {
     "name": "Perudo",

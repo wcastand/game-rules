@@ -17,13 +17,13 @@ Ajouter une entrée dans `src/games.json` et son image dans `public/images/` :
 
 ```json
 {
-  "name": "Azul",
-  "image": "images/azul.jpg",
-  "video_url": "https://www.youtube.com/watch?v=C9zOpikMSzA",
-  "owner": "William",
-  "tags": ["Stratégie", "Jouable à 2"],
-  "duration": "~30-45 min",
-  "players": "2 à 4",
+  "name": "Skyjo",
+  "image": "images/skyjo.jpg",
+  "video_url": "https://www.youtube.com/watch?v=4BJv_vDqou8",
+  "owner": "Diane",
+  "tags": ["Ambiance", "Cartes", "Grand groupe", "Jouable à 2"],
+  "duration": "~30 min",
+  "players": "2 à 8",
   "age": 8
 }
 ```
