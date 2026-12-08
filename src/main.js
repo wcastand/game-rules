@@ -86,7 +86,11 @@ function card(game, index) {
     <div class="flex flex-1 flex-col gap-1.5 p-3">
       <h2 class="leading-tight font-semibold">${escape(game.name)}</h2>
       <p class="flex flex-wrap gap-x-2.5 gap-y-0.5 text-xs text-stone-500 dark:text-stone-400">${meta}</p>
-      <p class="mt-auto pt-1 text-xs text-stone-500 dark:text-stone-400">Amené par <span class="font-medium text-stone-700 dark:text-stone-300">${escape(game.owner)}</span></p>
+      ${
+        game.owner
+          ? `<p class="mt-auto pt-1 text-xs text-stone-500 dark:text-stone-400">Amené par <span class="font-medium text-stone-700 dark:text-stone-300">${escape(game.owner)}</span></p>`
+          : ''
+      }
     </div>`
   const base =
     'flex h-full w-full flex-col overflow-hidden rounded-2xl border border-stone-200 bg-white text-left dark:border-stone-800 dark:bg-stone-900'

@@ -1,5 +1,20 @@
 [
   {
+    "name": "6 qui prend !",
+    "image": "images/6-qui-prend.jpg",
+    "video_url": "https://www.youtube.com/watch?v=kEvS1t9bpEk",
+    "owner": null,
+    "tags": [
+      "Ambiance",
+      "Cartes",
+      "Grand groupe",
+      "Jouable à 2"
+    ],
+    "duration": "~45 min",
+    "players": "2 à 10",
+    "age": 10
+  },
+  {
     "name": "7 Wonders",
     "image": "images/7-wonders.jpg",
     "video_url": "https://www.youtube.com/watch?v=Gnl2iiu9PZ0",
@@ -229,6 +244,19 @@
     "duration": "Variable (~20 min)",
     "players": "3 à 8",
     "age": 12
+  },
+  {
+    "name": "Papayoo",
+    "image": "images/papayoo.jpg",
+    "video_url": "https://www.youtube.com/watch?v=FYXKZgdk9_8",
+    "owner": null,
+    "tags": [
+      "Cartes",
+      "Grand groupe"
+    ],
+    "duration": "~30 min",
+    "players": "3 à 8",
+    "age": 7
   },
   {
     "name": "Perudo",
