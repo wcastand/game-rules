@@ -71,7 +71,7 @@
     "name": "Black Stories",
     "image": "images/black-stories.jpg",
     "video_url": "https://www.youtube.com/watch?v=Q-quU5RdBjY",
-    "owner": null,
+    "owner": "Ophélie",
     "tags": [
       "Ambiance",
       "Coopératif",
@@ -161,7 +161,7 @@
     "name": "DJ Set",
     "image": "images/dj-set.jpg",
     "video_url": "https://www.youtube.com/watch?v=OGitEn82wxI",
-    "owner": null,
+    "owner": "Ophélie",
     "tags": [
       "Ambiance",
       "En équipe",
@@ -249,7 +249,7 @@
     "name": "Love Letter",
     "image": "images/love-letter.jpg",
     "video_url": "https://www.youtube.com/watch?v=c8tWq0y83oU",
-    "owner": "William",
+    "owner": "William & Ophélie",
     "tags": [
       "Bluff",
       "Cartes",
@@ -413,7 +413,7 @@
     "name": "Top Ten",
     "image": "images/top-ten.jpg",
     "video_url": "https://www.youtube.com/watch?v=GMNwYjUuKCU",
-    "owner": null,
+    "owner": "Ophélie",
     "tags": [
       "Ambiance",
       "Coopératif",
