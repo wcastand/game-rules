@@ -68,6 +68,22 @@
     "age": 8
   },
   {
+    "name": "Black Stories",
+    "image": "images/black-stories.jpg",
+    "video_url": "https://www.youtube.com/watch?v=Q-quU5RdBjY",
+    "owner": null,
+    "tags": [
+      "Ambiance",
+      "Coopératif",
+      "Rapide",
+      "Grand groupe",
+      "Jouable à 2"
+    ],
+    "duration": "~20 min",
+    "players": "2 à 15",
+    "age": 12
+  },
+  {
     "name": "Cartes classiques",
     "image": "images/cartes-classiques.svg",
     "video_url": null,
@@ -140,6 +156,21 @@
     "duration": "~30 min",
     "players": "3 à 8",
     "age": 14
+  },
+  {
+    "name": "DJ Set",
+    "image": "images/dj-set.jpg",
+    "video_url": "https://www.youtube.com/watch?v=OGitEn82wxI",
+    "owner": null,
+    "tags": [
+      "Ambiance",
+      "En équipe",
+      "Quiz",
+      "Grand groupe"
+    ],
+    "duration": "~20-30 min",
+    "players": "3 à 16",
+    "age": 12
   },
   {
     "name": "Dnup",
@@ -377,6 +408,21 @@
     "duration": "~20 min",
     "players": "3 à 6",
     "age": 10
+  },
+  {
+    "name": "Top Ten",
+    "image": "images/top-ten.jpg",
+    "video_url": "https://www.youtube.com/watch?v=GMNwYjUuKCU",
+    "owner": null,
+    "tags": [
+      "Ambiance",
+      "Coopératif",
+      "Mots & idées",
+      "Grand groupe"
+    ],
+    "duration": "~30 min",
+    "players": "4 à 9",
+    "age": 14
   },
   {
     "name": "Trio",
